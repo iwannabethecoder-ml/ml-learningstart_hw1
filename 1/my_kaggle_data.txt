@@ -1,0 +1,19 @@
+KGAT_2e1b769491614ee106856dc553d0d49c
+
+
+
+
+To use this token, set the KAGGLE_API_TOKEN environment variable:
+export KAGGLE_API_TOKEN=KGAT_2e1b769491614ee106856dc553d0d49c
+
+
+
+
+Or save it to ~/.kaggle/access_token, where the client will read it automatically:
+mkdir -p ~/.kaggle && echo KGAT_2e1b769491614ee106856dc553d0d49c > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
+
+
+
+
+Then you can use the client as follows:
+kaggle competitions list
